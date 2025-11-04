@@ -1,0 +1,274 @@
+.sidebar {
+    border-right: 1px solid $twitter-background;
+    flex: 0.2;
+    /* min-width: 250px; */
+    margin-top: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: #fff;
+    opacity: 1;
+
+
+    & > a {
+        &:hover div{
+            background-color: #e8f5fe;
+            border-radius: 50px;
+            color: $twitter-color;
+            transition: color 100ms ease-out;
+        }
+    }
+}
+
+.sidebar-mobile {
+    width: 100%;
+    margin-top: 20px;
+    z-index: 899;
+    background-color: #fff;
+    opacity: 1;
+
+    & > a {
+        &:hover div{
+            background-color: #e8f5fe;
+            border-radius: 50px;
+            color: $twitter-color;
+            transition: color 100ms ease-out;
+        }
+
+        & .sidebarOption{
+            margin-left: 20px;
+        }
+    }
+}
+
+.sidebar__twitterIcon {
+    color: $twitter-color;
+    font-size: 30px !important;
+    margin-left: 20px;
+    margin-bottom: 20px;
+
+    &.big_logo {
+        height: 150px; 
+        // width: 150px;
+    }
+
+    &.small_logo {
+        max-height: 50px;
+    }
+}
+
+.sidebar__tweet {
+    background-color: $twitter-color !important;
+    border: none !important;
+    color: white !important;
+    font-weight: 700 !important;
+    font-size: 15px !important;
+    text-transform: inherit !important;
+    border-radius: 30px !important;
+    height: 50px !important;
+    margin-top: 20px !important;
+
+    &.disabled {
+        background: rgb(229, 243, 255) !important; 
+        border-color:rgb(229, 243, 255) !important; 
+    }
+
+    &.save {
+        padding: 0 30px;
+    }
+
+    &.ghost {
+        background-color: transparent !important;
+        border: 2px solid $twitter-background !important;
+        color: $twitter-color !important;
+    }
+
+    &.danger {
+        background-color: $danger !important;
+    }
+
+    &.black {
+        background-color: $black !important;
+    }
+
+    &.green {
+        background-color: $green !important;
+    }
+
+    &.blackText {
+        color: $black !important;
+    }
+
+    &.grey {
+        background-color: rgb(239, 243, 244) !important;
+        color: $black !important;
+    }
+
+    &.disabled {
+        background-color: rgba(29, 155, 240, 0.7) !important;
+        color: #ccc !important;
+        cursor: not-allowed;
+    }
+
+    &.blue {
+        background-color: transparent !important;
+        border: 1px solid rgba(255, 255, 255, 0.35) !important;
+        color: #fff !important;
+    }
+
+    &.white {
+        background-color: #fff !important;
+        color: #000 !important;
+    }
+
+    &.heart {
+        background-color: transparent !important;
+        border: 2px solid $twitter-background !important;
+        color: $heart !important;
+    }
+
+    &.heart_background {
+        background-color: $heart !important;
+        border: none !important;
+        color: #fff !important;
+    }
+
+    &.red_border {
+        border-color: $heart !important;
+    }
+
+    &.noMargin {
+        margin-top: 0px !important;
+    }
+
+    &.lessPadding {
+        &.MuiButton-text {
+            padding: 3px 16px;
+            // padding: 6px 8px; // This is the defauly
+        }
+
+        &.MuiButton-root {
+            padding: 3px 16px;
+            // padding: 6px 16px; // This is the defauly
+        }
+    }
+
+    &.minWidth {
+        min-width: 50px;
+        height: 36px !important;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    &.authAlert {
+        min-width: fit-content;
+        height: fit-content !important;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    &.cta_btn {
+        margin-top: 30px !important;
+    }
+}
+
+.sidebar__profile__container {
+    margin-bottom: 12px; 
+    margin-top: 12px;
+}
+
+.sidebar__profile { 
+    cursor: pointer; 
+    border-bottom-left-radius:  50px; 
+    border-bottom-right-radius: 50px; 
+    border-top-left-radius: 50px; 
+    border-top-right-radius: 50px; 
+    display:  flex; 
+    align-items:  center; 
+    padding: 12px;
+
+    &.mobileMenu {
+        padding: 0 20px;
+    }
+
+    &.topNav {
+        padding: 0;
+        border-bottom-left-radius:  0px; 
+        border-bottom-right-radius: 0px; 
+        border-top-left-radius: 0px; 
+        border-top-right-radius: 0px; 
+
+        &:hover {
+            background: inherit;
+        }
+    }
+
+    &:hover {
+        background: #e8f5fe;
+    }
+
+    & .post__avatar {
+        margin-left: 0px; 
+        margin-top: 0;
+    }
+
+    // Mobile
+    &.mobileMenu .post__avatar {
+        margin-left: 0px; 
+        margin-top: 20px;
+    }
+}
+
+.sidebar__profile__text__container {
+    flex-shrink: 1; 
+    max-width: 100%;
+}
+
+.sidebar__profile__text {
+    margin: 0 12px; 
+    flex-grow: 1; 
+    max-width: 100%;
+
+    & > div:first-of-type {
+        color: rgb(15, 20, 25); 
+        font-weight: 700; 
+        font-size: 15px; 
+        line-height: 20px; 
+        word-wrap: break-word;
+
+        & span {
+            word-wrap: break-word; 
+            max-width: 100%; 
+            overflow-x: hidden; 
+            overflow-y: hidden; 
+            text-overflow: ellipsis; 
+            white-space: nowrap; 
+            box-sizing: border-box;
+        }
+    }
+
+    & > div:last-of-type {
+        flex-shrink: 1; 
+        display: flex; 
+        align-items: center;
+
+        & div {
+            color: rgb(83, 100, 113); 
+            font-weight: 400; 
+            font-size: 15px; 
+            line-height: 20px; 
+            word-wrap: break-word; 
+            overflow-x: hidden; 
+            overflow-y: hidden; 
+            text-overflow: ellipsis; 
+            white-space: nowrap; 
+            box-sizing: border-box;
+        }
+    }
+}
+
+.sidebar__profile__btn {
+    justify-content: flex-end; 
+    flex-grow: 1; 
+    display: flex; 
+    align-items: center
+}

@@ -1,0 +1,89 @@
+.modalPost {
+    display: flex;
+    align-items: flex-start;
+    position: relative;
+}
+
+.modalPost__body {
+    flex: 1;
+    padding: 10px;
+}
+
+.modalPost__headerDescription {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.modalPost__headerText {
+
+    & > h3 {
+        font-size: 15px;
+        margin-bottom: 5px;
+        width: fit-content;
+    
+        & a {
+            text-decoration: none;
+            color: #333;
+
+            &:hover span:first-of-type {
+                text-decoration: underline;
+            }
+
+            & > span:last-of-type {
+                font-weight: 500;
+                font-size: 13px;
+                color: $gray;
+                text-decoration: none;
+            }
+        }
+
+        & > span:first-of-type, span:last-of-type {
+            position: relative;
+            z-index: 10;
+        }
+
+        & > span:nth-of-type(2) {
+            font-size: 12px;
+            margin: 0 3px 0 4px;
+            color: $gray;
+        }
+    
+    }
+}
+
+.modalPost__badge {
+    font-size: 14px !important;
+    color: $twitter-color;
+}
+
+.modalPost__headerSpecial {
+    font-weight: 400;
+    font-size: 12px;
+    color: $gray;
+    position: relative;
+    z-index: 10;
+
+    &:hover {
+        text-decoration: underline;
+    }
+}
+
+.modalPost__avatar {
+    margin: 0 0 20px 0;
+    border-radius: 50%;
+
+    & .MuiAvatar-root {
+        width: 55px !important;
+        height: 55px !important;
+        border: 1px solid $twitter-background;
+    }
+
+    & .sb-avatar {
+        width: 55px !important; 
+        height: 55px !important; 
+
+        & div div {
+            font-size: 18px !important;
+        }
+    }
+}

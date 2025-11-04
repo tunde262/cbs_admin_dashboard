@@ -1,0 +1,88 @@
+/**
+
+
+Delivery =  {
+     
+    driver: {
+        type: Schema.Types.ObjectId,
+        ref: 'driver'
+    },
+    start_from: [
+        {
+            type: Schema.Types.ObjectId,
+            ref: 'location'
+        },
+    ],
+    destinations: [
+        {
+            formatted_address: {
+                type: String, 
+                required: true
+            },
+            address_2: {
+                type: String
+            },
+            placeId: {
+                type: String,
+            },
+            coordinates: {
+                type: [Number]
+            },
+            customer_ID: {
+                type: Schema.Types.ObjectId,
+                ref: 'customer'
+            },
+            first_name: {
+                type: String,
+            },
+            last_name: {
+                type: String,
+            },
+            phone: {
+                type: String
+            },
+        },
+    ],
+    items: [
+        {
+            item_ID: {
+                type: Object, 
+                required: true
+            },
+            location_ID: {
+                type: Object, 
+                required: true
+            },
+        },
+    ],
+    status: {
+        type: String,
+        enum: ['new order', 'pending', 'shipping', 'complete'],
+        default:'new order'
+    },
+    
+    delivery_instructions: {
+        type: String
+    },
+    activity: [
+        {
+            title: {
+                type: String
+            },
+            text: {
+                type: String
+            },
+            date: {
+                type: Date,
+                default: Date.now
+            }
+        }
+    ],
+    date: {
+        type: Date,
+        default: Date.now
+    }
+}
+
+
+*/

@@ -1,0 +1,111 @@
+.product_media_image_container {
+    height: 100%; 
+    position: relative; 
+    margin: 5px; 
+    width: 95%; 
+    height: 205px; 
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e6ecf0;
+    cursor: pointer;
+    background: #e6ecf0;
+
+    & > img {
+        height: 100%;
+        margin: auto;
+    }
+}
+
+.media_image_overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    color:#fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    opacity: 0;
+  }
+
+  .media_image_overlay:hover {
+    opacity: 1;
+  }
+
+  .media_overlay_container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+
+    &.top {
+        justify-content: center;
+        font-size: 1.5rem;
+        font-weight: 500;
+        flex: 1;
+        text-align: center;
+        cursor: pointer;
+    }
+
+    &.bottom {
+
+    }
+}
+
+.media_overlay_section {
+    // flex: 1; 
+    padding: 5px; 
+    display: flex; 
+    align-items: center;
+
+    &.longer{
+        flex: 2.5; 
+
+        & .media_overlay_section_icon_container {
+            border-radius: 20px;
+        }
+    }
+}
+
+.media_overlay_section_icon_container {
+    width: 100%; 
+    border-radius: 50%; 
+    height: 35px; 
+    background: rgba(255, 255, 255, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #000;
+    font-size: 0.9rem;
+    font-weight: 600;
+    box-sizing: border-box;
+    cursor: pointer;
+
+    &:hover {
+        background: rgba(255, 255, 255, 1);
+    }
+
+    & .MuiSvgIcon-root {
+        width: 22px !important;
+        height: 22px !important;
+    }
+
+    &.active {
+        background: rgba(255, 255, 255, 1);
+        
+        & .MuiSvgIcon-root {
+            color: $heart;
+        }
+    }
+
+    &.round {
+        width: 35px;
+    }
+}
+
+.media_overlay_section_icon {
+    margin-top: 5px;
+}

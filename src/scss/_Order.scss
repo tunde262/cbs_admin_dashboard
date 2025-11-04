@@ -1,0 +1,77 @@
+.order {
+    display: flex;
+    flex-direction: column;
+    border-bottom: 1px solid $twitter-background;
+    padding: 20px 15px;
+
+    &.active {
+        border-right: 2px solid $twitter-color;
+    }
+
+    &.hoverEffects:hover {
+        background-color: #f5f8fa;
+    }
+}
+
+.refund {
+    display: flex;
+    flex-direction: column;
+    border-bottom: 1px solid $twitter-background;
+    padding: 20px 15px;
+    background: #f5f8fa;
+    margin: 10px 0;
+    border-radius: 16px;
+}
+
+.order__body {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+
+    & > img {
+        border-radius: 20px;
+    }
+}
+
+.order__section {
+    flex: 0.6;
+    
+    &:last-of-type {
+        flex: 0.4;
+    }
+}
+
+.order__headerDescription {
+    font-weight: 400;
+    font-size: 13px;
+    color: $gray;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+
+.order__headerText {
+    text-align: left;
+
+    & > h3 {
+        font-size: 15px;
+        margin-bottom: 5px;
+    }
+}
+
+.order__avatar {
+    padding: 15px 5px 15px 20px;
+
+    & .MuiAvatar-root {
+        width: 50px !important;
+        height: 50px !important;
+    }
+}
+
+.offer_header_icon {
+    & .MuiSvgIcon-root {
+        width: 40px !important;
+        height: 40px !important;
+    }
+}

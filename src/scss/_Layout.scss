@@ -1,0 +1,75 @@
+.delivery_widget {
+    border: 1px solid #e6ecf0; 
+    height: 44px; 
+    box-sizing: border-box; 
+    border-radius: 100px; 
+    margin-right: 16px;
+    margin-bottom: 0; 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    padding: 4px; 
+    cursor: pointer;
+
+    &:hover {
+        background: $twitter-background;
+    }
+
+    &.isTablet {
+        margin-right: 0;
+    }
+
+    &.inCart {
+        margin-bottom: 24px;
+    }
+
+    &.authPage {
+        justify-content: center;
+        margin: 10px 0;
+        height: 50px;
+    }
+
+    &.black { 
+        background: #000;
+        color: #fff;
+    }
+
+    &.grey_background {
+        background: $twitter-background;
+
+        &:hover {
+            background: darken($color: $twitter-background, $amount: 5);
+        }
+    }
+}
+
+.delivery_widget_icon_container {
+    background-color: #4ECCFF; 
+    height:36px; 
+    align-items:center; 
+    width: 36px; 
+    justify-content:center; 
+    display:flex; 
+    padding:6px; 
+    display:flex; 
+    border-radius:50%; 
+    box-sizing:border-box;
+
+    &.closed {
+        border: 2px solid #e6ecf0; 
+        color: red;
+        background: transparent;
+    }
+
+    &.add_address {
+        border: 2px solid #e6ecf0; 
+        color: rgb(29, 155, 240);
+        background: transparent;
+    }
+
+    & .MuiSvgIcon-root {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}

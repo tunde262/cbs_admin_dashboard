@@ -1,0 +1,607 @@
+.post_container {
+    border-bottom: 1px solid $twitter-background;
+    position: relative;
+}
+
+.post {
+    display: flex;
+    align-items: stretch;
+    border-bottom: 1px solid $twitter-background;
+    position: relative;
+    background: #fff;
+
+    &.hasPostContainer {
+        border-bottom: none;
+    }
+
+    &.hide {
+        display: none;
+    }
+
+    &:hover {
+        // background-color: #f5f8fa;
+        cursor: pointer;
+
+        & .secondaryBtn {
+            // background-color: #f5f8fa;
+
+            &.active {
+                border: 1px solid $twitter-background; 
+            }
+        }
+
+        & .post__body .edit-dropdown {
+            background: #f5f8fa;
+        }
+
+        .post_see_more_btn {
+            text-decoration: underline;
+        }
+    }
+
+    &.noHighlight:hover {
+        background-color: #fff;
+        cursor: default;
+    }
+
+}
+
+.post__body {
+    flex: 1;
+    padding: 10px;
+
+    & > img {
+        border-radius: 20px;
+    }
+}
+
+// --- Post Badges & Tags
+
+.post_tag {
+    padding: 0 10px 3px;
+    font-weight: 500;
+    font-size: .75rem;
+    color: $twitter-color;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    border-radius: 32px;
+    cursor: pointer;
+    background-color: $hover-blue;
+
+    &.no_padding {
+        padding: 0 10px;
+    }
+
+    &.margin_top {
+        margin-top: 3px;
+    }
+
+    &.margin_bottom {
+        margin-bottom: 3px;
+    }
+    
+    &.margin_right {
+        margin-right: 3px;
+    }
+
+    &.margin_left {
+        margin-left: 3px;
+    }
+
+    &.price_tag {
+        background-color: rgba(0, 161, 0, 0.1) !important;
+        color: rgb(20, 140, 63);
+    }
+}
+
+// --- END: Post Badges & Tags
+
+// Post Image Container & elements
+
+.new_imgContainer {
+    height: fit-content; 
+    margin-top: 15px; 
+    box-sizing: border-box; 
+    overflow-x: scroll; 
+    overflow-y: auto; 
+    padding-bottom: 12px; 
+    z-index: 10;
+    position: absolute;
+    right: 0;
+    left: 0;
+    white-space: nowrap;
+    padding-left: 80px;
+
+    &.admin {
+        margin-top: 30px;
+    }
+
+    &.in_chatBox {
+        padding-left: 0px !important;
+        position: relative;
+    }
+
+    &.has_horizontalImg {
+        padding-left: 70px;
+    }
+
+    &.in_modal {
+        // position: relative;
+        padding-left: 0;
+    }
+
+    /* Hide scrollbar from Chrome and Opera*/
+    &::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* Hide scrollbar for IE, Edge and Firefox*/
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+}
+
+.post__imgContainer{
+    box-sizing: border-box;
+    margin-top: 1rem;
+    overflow: hidden;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    border-radius: 16px;
+    border: 1px solid rgb(207, 217, 222);
+    width: 100%;
+    height: calc(calc(calc(calc(calc(1300px * 0.8) - 50px) * 0.6) * .53) - 45px);
+    min-height: 283.5px;
+    z-index: 10;
+
+    &.one_image {
+        min-height: 283.5px;
+    }
+
+    &.two_images {
+        min-height: 270px;
+    }
+
+    // & img {
+    //     width: 100%;
+    //     border-radius: 16px;
+    // }
+
+    & > .post__imgRow:first-of-type {
+        border-top-right-radius: 0;
+        border-bottom-right-radius: 0;
+        margin-right: 2px;
+
+        & > .post__imgColumn {
+
+            &:first-of-type {
+                border-top-right-radius: 0;
+                border-bottom-right-radius: 0;
+                border-bottom-left-radius: 0;
+            }
+
+            &:last-of-type {
+                border-top-right-radius: 0;
+                border-top-left-radius: 0;
+                border-bottom-right-radius: 0;
+                border-bottom-left-radius: 0;
+            }
+        }
+    }
+
+    & > .post__imgRow:last-of-type {
+        border-top-left-radius: 0;
+        border-bottom-left-radius: 0;
+
+        & > .post__imgColumn {
+
+            &:first-of-type {
+                border-top-left-radius: 0;
+                border-bottom-left-radius: 0;
+                border-bottom-right-radius: 0;
+            }
+
+            &:last-of-type {
+                border-top-left-radius: 0;
+                border-top-right-radius: 0;
+                border-bottom-left-radius: 0;
+            }
+        }
+    }
+}
+
+.post__imgRow {
+    height: 100%;
+    width: calc(50% - 1px);
+    border-radius: 16px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+
+    & > .post__imgColumn {
+
+        &:first-of-type {
+            margin-bottom: 2px;
+        }
+    }
+}
+
+.post__imgColumn{
+    box-sizing: border-box;
+    border-radius: 16px;
+    width: 100%;
+    height: 50%;
+    position: relative;
+    overflow: hidden;
+}
+
+// End
+
+.post__shoppable {
+    padding-right: 25px; 
+    padding-left: 5px;
+    text-align: center;
+
+    & > p {
+        font-size: 14px;
+        font-weight: 600;
+        color: $twitter-color;
+    }
+}
+
+.post__footer {
+    display: flex;
+    justify-content: space-between;
+    margin-right: 30px;
+    margin-top: 20px;
+    color: $light-gray;
+
+    &.hasImg {
+        margin-top: 30px;
+    }
+
+    & > div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        & button {
+            position: relative;
+            z-index: 10;
+        }
+
+        & p {
+            font-size: 15px;
+            margin-left: 10px;
+        }
+
+        &.active {
+            color: $danger;
+        }
+
+        & .MuiSvgIcon-root:not(:last-of-type) {
+            width: 1.1rem;
+            height: 1.1rem;
+        }
+    
+        & .MuiSvgIcon-root:last-of-type {
+            width: 1rem;
+            height: 1rem;
+        }
+    }
+
+    &.cta_btn {
+        margin-top: 20px !important;
+    }
+}
+
+.post__headerDescription {
+    margin-bottom: 10px;
+    font-size: 23px;
+    font-weight: 500;
+    word-break: break-word;
+
+    &.withImgs {
+        font-size: 20px;
+    }
+}
+
+.post__headerText {
+
+    & > h3 {
+        font-size: 15px;
+        margin-bottom: 5px;
+        width: fit-content;
+
+        &.isReply {
+            margin-bottom: 2px;
+        }
+    
+        & a {
+            text-decoration: none;
+            color: #333;
+
+            &:hover span:first-of-type {
+                text-decoration: underline;
+            }
+
+            & > span:last-of-type {
+                font-weight: 500;
+                font-size: 13px;
+                color: $gray;
+                text-decoration: none;
+            }
+        }
+
+        & > span:first-of-type, span:last-of-type {
+            position: relative;
+            z-index: 10;
+        }
+
+        & .comment_username a span {
+            color: rgb(15, 20, 25) !important;
+            font-weight: 700;
+            font-size: 15px;
+        }
+
+        & > span:nth-of-type(2) {
+            font-size: 12px;
+            margin: 0 3px 0 4px;
+            color: $gray;
+        }
+    
+    }
+}
+
+.replying_to_title {
+    margin-bottom: 5px;
+    display: inline-block;
+    box-sizing: border-box;
+    color: $gray;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    word-break: break-word;
+
+    & > a {
+        color: $twitter-color;
+        cursor: pointer;
+        word-break: break-word;
+        text-decoration: none;
+        font-weight: 500;
+    }
+}
+
+.noUnderline {
+    text-decoration: none;
+}
+
+.post__badge {
+    font-size: 14px !important;
+    color: rgb(83, 100, 113);
+
+    &.active {
+        color: $twitter-color;
+    }
+}
+
+.post__headerSpecial {
+    font-weight: 400;
+    font-size: 12px;
+    color: $gray;
+    position: relative;
+    z-index: 10;
+
+    &:hover {
+        text-decoration: underline;
+    }
+}
+
+.post__avatar {
+    margin-left: 20px;
+    margin-top: 10px;
+    z-index: 10;
+    border-radius: 50%;
+    cursor: pointer;
+
+    & .MuiAvatar-root {
+        width: 40px !important;
+        height: 40px !important;
+        border: 1px solid $twitter-background;
+    }
+
+    &.in_chatBox {
+        margin-left: 0px;
+        margin-top: 0px;
+
+        & .sb-avatar {
+            width: 28px !important;
+            height: 28px !important;
+
+            & div div {
+                font-size: 12px !important;
+            }
+        }
+    }
+
+    &.postComment .MuiAvatar-root {
+        width: 36px !important;
+        height: 36px !important;
+    }
+
+    &.postComment .sb-avatar {
+        width: 36px !important; 
+        height: 36px !important; 
+
+        & div div {
+            font-size: 15px !important;
+        }
+    }
+
+    &.layoutHeader .MuiAvatar-root {
+        width: 30px !important;
+        height: 30px !important;
+    }
+
+    &.layoutHeader .sb-avatar {
+        width: 30px !important; 
+        height: 30px !important; 
+
+        & div div {
+            font-size: 10px !important;
+        }
+    }
+
+    &.layoutSearch {
+        color: rgb(83, 100, 113); 
+        display: flex; 
+        justify-content: center; 
+        align-items: center; 
+        margin-right: 15px; 
+        margin-left: 0px; 
+        margin-top:0; 
+        margin-bottom: 0px;
+        width: 35px;
+        border: 1px solid $twitter-background;
+        color: #333;
+
+        & .MuiAvatar-root {
+            width: 30px !important;
+            height: 30px !important;
+        }
+
+        &:hover {
+            color: $twitter-color;
+            cursor: pointer;
+        }
+    }
+
+    &.addIcon {
+
+        &:hover {
+            background-color: #ebf1ff !important;
+        }
+    }
+}
+
+.post__overlay {
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    z-index: 9;
+
+    position: absolute;
+
+    &:hover {
+        cursor: pointer;
+    }
+}
+
+
+.imageBlock__overlay {
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    z-index: 12;
+
+    position: absolute;
+
+    &:hover {
+        cursor: pointer;
+    }
+
+    &.noHighlight:hover {
+        cursor: default;
+    }
+}
+
+.post__moreBtn {
+    z-index: 10;
+    height: 32px;
+    width: 32px;
+    border-radius: 50%;
+    margin-top: 5px;
+    margin-right: 16px;
+    top: 4px;
+    right: 4px;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+
+    &.chatMore {
+        top: 8px;
+        right: 4px;
+    }
+
+    & .MuiSvgIcon-root {
+        color: $light-gray !important;
+        width: 22px !important;
+        height: 22px !important;
+    }
+
+    &:hover {
+        background: #ebf1ff;
+    }
+
+    &.has_parent_post {
+        top: 74px;
+    }
+}
+
+.post__adLabel {
+    z-index: 10;
+    margin-top: 10px;
+    margin-right: 32px;
+    top: 4px;
+    right: 36px;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #E2E3E5; 
+    color: #383D41; 
+    font-weight: 500; 
+    width: fit-content; 
+    font-size: 11px; 
+    height: fit-content; 
+    border-radius: 15px; 
+    padding: 2px 8px;
+}
+
+.post_thread_indicator {
+    width: 2px; 
+    background-color: rgb(207, 217, 222); 
+    margin-top: 4px; 
+    flex-grow: 1;
+    margin-left: auto; 
+    margin-right: 24px; 
+    box-sizing: border-box;
+}
+
+.post_message_text, .post_message_text > p {
+    font-size: 18px !important;
+    color: rgb(15, 20, 25) !important;
+}
+
+.post_see_more_btn {
+    color: rgb(29, 155, 240);
+    cursor: pointer;
+
+    &:hover {
+        text-decoration: underline;
+    }
+}

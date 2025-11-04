@@ -1,0 +1,679 @@
+// Header
+
+.chatBox {
+    border-right: 1px solid $twitter-background;
+}
+
+.chatBox__header {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid $twitter-background;
+    position: relative;
+    padding: 5px 0;
+
+    & > h2 {
+        margin-left: 10px;
+        font-size: 20px;
+        font-weight: 800;                                                                                                                                                                                                                                                                                                                                                                 
+    }
+
+    &.not_found {
+        display: none;
+    }
+}
+
+.chatBox__btnContainer {
+    padding: 10px;
+    margin-left: 10px;
+    color: $twitter-color;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    &:hover {
+        cursor: pointer;
+        background-color: rgba(29, 161, 242, 0.1);
+        border-radius: 50%;
+    }
+
+    & > .MuiSvgIcon-root {
+        width: 1em !important;
+        height: 1em !important;
+    }
+} 
+
+.chatBox__headerText > h3 {
+    font-size: 20px;
+}
+
+.chatBox__headerText > p {
+    font-size: 13px;
+    color: rgb(83, 100, 113);
+
+}
+
+.chatBox__badge {
+    font-size: 14px !important;
+    color: rgb(83, 100, 113);
+
+    &.active {
+        color: $twitter-color;
+    }
+}
+
+.chatBox__headerSpecial {
+    font-weight: 400;
+    font-size: 12px;
+    color: $gray;
+}
+
+.chatBox__avatar {
+    padding: 10px 15px;
+    cursor: pointer;
+
+    & .MuiAvatar-root {
+        width: 35px !important;
+        height: 35px !important;
+    }
+
+    & .sb-avatar {
+        width: 35px !important; 
+        height: 35px !important; 
+
+        & div div {
+            font-size: 14px !important;
+        }
+    }
+}
+
+// ---- End ----- 
+
+.chatBox__body {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.chatBox__chat {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    overflow-y: scroll;
+}
+
+.chatBox__messages {
+    flex-grow: 1;
+}
+// Footer
+
+.chatBox__footer {
+    width: 100%;
+    // height: 70px;
+}
+
+// Chatbox Profile
+.chatBox__profile {
+    border-bottom: 1px solid $twitter-background;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 15px;
+    padding: 40px 20px 20px;
+    cursor: pointer;
+
+    &:hover {
+        background-color: $hover-background;
+    }
+}
+
+.chatBox__profileHeader {
+    margin-bottom: 4px;
+
+    & > h3 {
+        font-weight: 700;
+        font-size: 15px;
+    }
+}
+
+.chatBox__profileSpecial {
+    font-weight: 400;
+    font-size: 14px;
+    margin-left: 4px;
+    color: $gray;
+}
+
+.chatBox__badge {
+    font-size: 14px !important;
+    color: rgb(83, 100, 113);
+
+    &.active {
+        color: $twitter-color;
+    }
+}
+
+.chatBox__profileDescription {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.chatBox__profileStats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+    font-size: 15px;
+    color: $gray;
+
+    & > p:first-child {
+        margin-right: 15px;
+
+    }
+
+    & > p:nth-child(2) {
+        margin-right: 15px;
+
+    }
+}
+
+.chatBox__profile__specialStat {
+    font-weight: 700;
+    color: #333;
+
+}
+
+.chatBox__membership {
+    display: flex;
+    color: $gray;
+    font-size: 15px;
+
+    & .MuiSvgIcon-root {
+        margin-right: 4px;
+        width: .8em !important;
+        height: .8em !important;
+    }
+}
+
+// Chat
+
+.chatBox__form {
+    display: flex;
+    border-top: 1px solid #D3D3D3;
+    border-bottom: 1px solid #D3D3D3;
+    margin: 0;
+    height: 100%;
+    padding: 4px 12px;
+    display: flex;
+    align-items: center;
+    
+}
+
+.chatBox__actions {
+    margin-right: 4px;
+    display: flex;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    color: rgb(29, 155, 240);
+    min-width: 36px;
+    min-height: 36px;
+    border-radius: 50%;
+
+    & .MuiSvgIcon-root {
+        width: 20px;
+        height: 20px;
+        
+    }
+
+    &:hover {
+        background-color: rgb(29, 155, 240, 0.1);
+        cursor: pointer;
+    }
+}
+
+.chatBox__input__container {
+    background-color: rgb(239, 243, 244);
+    display: flex;
+    border-radius: 16px;
+    padding: 4px;
+    align-items: center;
+    width: 100%;
+
+
+    // Text Editor
+    & .chatBox_input_box {
+        width: 100%;
+
+        & > div:first-of-type {
+            height: 10rem;
+            width: 100%;
+            margin: 12px;
+            box-sizing: border-box;
+            display: flex;
+            overflow: hidden;
+            // padding: 177.661%;
+        
+
+            // & > div {
+            //     width: 84.4304px;
+            //     height: 100%;
+            //     min-width: 10em;
+            //     cursor: pointer;
+            //     border-radius: 16px;
+            //     position: relative;
+            //     overflow: hidden;
+
+            //     &.horizontal {
+            //         width: 200px;
+            //     }
+            // }
+        }
+
+        & > div:nth-of-type(2) {
+            min-height: 1.2em !important;
+            width: 100%;
+            // max-width: calc(100vw - 70vw);
+            font-size: 1.2em;
+            border: none;
+            padding: 4px 12px;
+            border-radius: 8px;
+            background-color: inherit !important;
+        }
+    }
+
+    & .DraftEditor-root {
+        font-size: 23px;
+
+        & .public-DraftEditorPlaceholder-root {
+            color: #536471;
+        }
+
+        & .public-DraftStyleDefault-block {
+            margin: 0 !important;
+        }
+
+    }
+    & .rdw-editor-toolbar {
+        display: none;
+    }
+
+    & .rdw-editor-main {
+        min-height: 25px !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+}
+  
+.chatBox__input {
+    border: none;
+    border-radius: 79px;
+    width: 80%;
+    font-size: 1.2em;
+    padding: 4px 12px;
+    margin: 0;
+    background-color: inherit;
+
+    &:focus {
+        outline: none;
+    }
+}
+
+.chatBox__img--image {
+    position: absolute;
+    overflow: hidden;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    & a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    & a.fullHeight img {
+        height: 270px;
+    }
+
+    & a.fullWidth {
+        width: 120%;
+        
+        & img {
+            width: 120%;
+            // border-radius: 16px;
+        }
+    }
+}
+
+.chatBox__imgBtn {
+    height: 32px;
+    width: 32px;
+    margin: 8px 4px;
+    top: 4px;
+    left: 4px;
+    border-radius: 50%;
+    position: absolute;
+    background: rgba(15, 20, 25, 0.75);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    &:hover {
+        background: rgba(15, 20, 25, 1);
+        cursor: pointer;
+    }
+
+    & .MuiSvgIcon-root {
+        color: #fff !important;
+        width: 18px !important;
+        height: 18px !important;
+    }
+}
+  
+.sendButton {
+    font-size: 13px;  
+    background-color: #ebf1ff;  
+    color: $twitter-color;  
+    padding: 7px 16px;  
+    border: 1px solid #ebf1ff;  
+    border-radius: 4px;  
+    font-weight: 600;  
+    outline: none;  
+    text-align: center;
+
+    text-transform: uppercase;
+    width: 20%;
+    margin-left: 4px;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;
+    // height: 48px;
+
+    &:hover {
+        background-color: rgb(29, 155, 240, 0.1);
+
+    }
+    
+}
+
+  // Messages
+.messageContainer {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    // padding: 0 5%;
+    padding: 0 5px;
+    margin-top: 3px;
+    max-width: 100vw;
+
+    & .sb-avatar {
+        width: 40px !important; 
+        height: 40px !important; 
+        margin-left: -2px;
+
+        & div div {
+            font-size: 14px !important;
+        }
+    }
+
+    &.currentUser {
+        justify-content: flex-end;
+
+        & .messageBox__container {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            margin: 0 0;
+
+            & .messageBox{
+                background: $twitter-color;
+                border-bottom-left-radius: 16px;
+                border-bottom-right-radius: 0;
+                margin-right: 10px;
+        
+                & p {
+                    color: #fff;
+                }
+            }
+    
+            & .messageBox__specialText {
+                justify-content: flex-end;
+            }
+        }
+    }
+}
+.messageBox__container {
+    margin: 0 10px;
+
+    &.in_chatBox {
+        min-width: 50%;
+
+        & .messageBox {
+            width: 100% !important;
+        }
+    }
+}
+
+.messages__header {
+    top: 0;
+    background-color: white;
+    z-index: 50;
+    border: 1px solid $twitter-background;
+    border-right: none;
+    padding-top: 0;
+    padding-left: 20px;
+    padding-right: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    position: relative;
+
+    &.active {
+        position: sticky;
+    }
+
+    & > h2 {
+        font-size: 20px;
+        font-weight: 800;                                                                                                                                                                                                                                                                                                                                                                 
+    }
+}
+  
+.messages {
+    padding: 5% 0;
+    overflow: auto;
+    flex: auto;
+}
+
+.messageBox {
+    background: #F3F3F3;
+    border-radius: 16px;
+    padding: 12px 16px;
+    color: white;
+    // display: inline-block;
+    max-width: 80%;
+    width: fit-content;
+    border-bottom-left-radius: 0;
+
+    &.currentUser {
+        border-bottom-left-radius: 16px;
+        border-bottom-right-radius: 0;
+    }
+
+    & p {
+        font-size: 14px;
+        color: #333;
+        word-wrap: break-word;
+        font-weight: 500;
+    }
+
+    & img {
+        vertical-align: middle;
+    }
+}
+
+.messageBox__image {
+    outline-style: none;
+    display: flex;
+    align-items: stretch;
+    box-sizing: border-box;
+    flex-direction: column;
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    cursor: pointer;
+
+    margin-top: 3px;
+    margin-bottom: 3px;
+    margin-right: 10px;
+
+    &.fullHeight {
+        width: 300px;
+        height: 172.5px;
+    }
+
+    &.fullWidth {
+        width: 172.5px;
+        height: 270px;
+    }
+}
+
+.message__img--image {
+    position: absolute;
+    overflow: hidden;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 270px;
+
+    & a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    & a.fullHeight img {
+        height: 270px;
+    }
+
+    & a.fullWidth {
+        width: 100%;
+
+
+        & img {
+            width: 120%;
+            // border-radius: 16px;
+        }
+    } 
+}
+
+.messageBox__actions {
+    margin: -10px 0 0 0;
+    color: $twitter-background;
+    cursor: pointer;
+    height: 1.4em;
+    width: 1.4em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    
+    & > .MuiSvgIcon-root {
+        width: 0.8em !important;
+        height: 0.8em !important;
+    }
+
+    &:hover {
+        color: $heart;
+        border: 1px solid $twitter-background;
+        background-color: $twitter-background;
+
+        & > .MuiSvgIcon-root {
+            width: 1em !important;
+            height: 1em !important;
+        }
+    }
+}
+
+.messageBox__active {
+    margin: 5px 0 0 0;
+    color: $heart;
+    cursor: pointer;
+
+    & > .MuiSvgIcon-root {
+        width: 1.2em !important;
+        height: 1.2em !important;
+    }
+
+    &.currentUser {
+        margin: 5px 15px 0 15px;
+    }
+}
+
+.messageBox__specialText {
+    margin-top: 3px;
+    margin-bottom: 3px;
+    font-weight: 500;
+    font-size: 12px;
+    color: $gray;
+    display: flex;
+    padding: 0 10px
+}
+
+.no-chats-container {
+    height: 60%;
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    max-width: 400px;
+}
+
+.no-chats {
+    width: 100%;
+    margin: 32px auto;
+    box-sizing: border-box;
+    padding: 0 32px;
+
+    & h1 {
+        margin-bottom: 8px;
+        line-height: 36px;
+        font-size: 32px;
+        font-weight: 800;
+        text-align: left;
+        overflow-wrap: break-word;
+    }
+
+    & p {
+        margin-bottom: 28px;
+        text-align: left;
+        color: $gray;
+        font-weight: 400;
+        font-size: 15px;
+        line-height: 20px;
+        overflow-wrap: break-word;
+    }
+}
+
+.noChats__btn {
+    background-color: $twitter-color !important;
+    border: none !important;
+    color: white !important;
+    font-weight: 900 !important;
+    font-size: 16px !important;
+    text-transform: inherit !important;
+    border-radius: 30px !important;
+    height: 52px !important;
+    width: fit-content !important;
+    padding-right: 1.5rem !important;
+    padding-left: 1.5rem !important;
+}

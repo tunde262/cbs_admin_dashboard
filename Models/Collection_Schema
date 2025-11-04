@@ -1,0 +1,43 @@
+/**
+
+Category = {
+
+    name: {
+        type: String,
+        required: true
+    },
+    tags: {
+        type: [String],
+        required: true
+    },
+    visible: {
+        type: Boolean
+    },
+    cat_order: {
+        type: Number
+    },
+    img: {
+        type: Schema.Types.ObjectId, // There is no need to create references here
+        ref: 'uploads'
+    },
+    img_name: {
+        type: String
+    },
+    num_of_items: {
+        type: Number,
+        default: 0
+    },
+    items: [
+        {
+            item_id: {
+                type: Schema.Types.ObjectId,
+                ref: 'product'
+            },
+            item_order: {
+                type: Number
+            },
+        }
+    ]
+}
+
+*/
